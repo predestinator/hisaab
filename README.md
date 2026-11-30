@@ -8,6 +8,8 @@ It only keeps the record. It never holds, locks or moves coins, and amounts are 
 
 **Live on onyx-1:** https://onyx.testnets.gno.land/r/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/hisaab/v1
 
+**Demo video (2 min):** https://youtu.be/0v3ARcUa3UU
+
 ![A person's khata page on the testnet](docs/khata-page.png)
 
 ## Why

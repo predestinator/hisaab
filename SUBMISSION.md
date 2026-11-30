@@ -14,6 +14,8 @@ Gno.land realm / dApp (Gnome Tavern Hackathon)
 
 ## Links
 
+- Demo video: https://youtu.be/0v3ARcUa3UU
+- Repo: https://github.com/predestinator/hisaab
 - Live realm (onyx-1 testnet): https://onyx.testnets.gno.land/r/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/hisaab/v1
 - Example person page: https://onyx.testnets.gno.land/r/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/hisaab/v1:addr/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7
 - Example pair page: https://onyx.testnets.gno.land/r/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/hisaab/v1:pair/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/g1r5v0d73x7umwfx2kefvu90hmzrrthjnjrxhpm5
