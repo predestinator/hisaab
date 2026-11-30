@@ -1,0 +1,6 @@
+.wallet.env
+.gnokey/
+*.log
+demo/frames/
+demo/raw/
+.venv-demo/
